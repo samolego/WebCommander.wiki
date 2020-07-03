@@ -34,6 +34,26 @@ async function globalFunction(self) {
 myConsole.AVAILABLE_COMMANDS_MAP.set("my_global_cmd", "globalFunction");
 ```
 
+
+# Superuser mode
+To check whether user is in superuser mode, use `self.sudoMode` (boolean)
+```js
+async function isUsingSudo(self) {
+  var text, color;
+  if(self.sudoMode) {
+    text = "Yep, you have superuser access.";
+    color = "green";
+  }
+  else {
+    text = "You don't have superuser access";
+    color = "red";
+  }
+  
+  self.writeLine(text, color);
+}
+```
+
+
 # I don't get it!
 Well ... Let me give you an example
 

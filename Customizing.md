@@ -20,7 +20,7 @@ myConsole.AVAILABLE_COMMANDS_MAP.clear();
 myConsole.AVAILABLE_COMMANDS_MAP.set("help", "this.myHelpCommand");
 ```
 
-#### Overriding `myConsole` functions (local functions)
+#### Overriding `myConsole` functions (local methods)
 ```js
 myConsole.help = (self, args) => {
       console.log(args);
